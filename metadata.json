@@ -1,0 +1,5 @@
+{
+  "name": "AI Project Planner",
+  "description": "An application that takes a raw idea in text form, uses the Gemini API to analyze it, and generates a structured project plan and a technical implementation prompt.",
+  "requestFramePermissions": []
+}
